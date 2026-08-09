@@ -3,14 +3,14 @@ import JoiningLetter from './components/JoiningLetter';
 import './App.css';
 
 const DEFAULTS = {
-  date: '03/08/2025',
+  date: '05/08/2025',
   employeeName: 'Farha Shaheen',
   mobile: '8709991529',
   title: 'Ms.',
   positionTitle: 'Office Work',
   jobRole: 'Office Staff',
-  salary: '26000',
-  joiningDate: '01 September 2026',
+  salary: '34500',
+  joiningDate: '14 August 2026',
   probationMonths: '2',
   partnerName: 'PRASHANT GOPALBHAI SAKHIYA',
   partnerRole: 'PARTNER',
