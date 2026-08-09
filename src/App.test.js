@@ -1,8 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders joining letter generator', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText(/fill the details, preview the letter/i)).toBeInTheDocument();
+  expect(screen.getByDisplayValue('Farha Shaheen')).toBeInTheDocument();
+  expect(screen.getAllByText('GOPAL CONSTRUCTION').length).toBeGreaterThan(0);
 });

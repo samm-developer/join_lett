@@ -1,0 +1,210 @@
+.jl-document {
+  --jl-blue: #3b69bf;
+  --jl-blue-deep: #2f55b0;
+  --jl-blue-light: #6ba3e8;
+  --jl-text: #000000;
+  --jl-page-w: 210mm;
+  --jl-page-h: 297mm;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-family: Carlito, Calibri, 'Segoe UI', Arial, sans-serif;
+  color: var(--jl-text);
+}
+
+.jl-page {
+  position: relative;
+  flex: 0 0 auto;
+  width: var(--jl-page-w);
+  height: var(--jl-page-h);
+  min-height: var(--jl-page-h);
+  background: #fff;
+  box-sizing: border-box;
+  padding: 18mm 18mm 28mm;
+  box-shadow: 0 8px 28px rgba(20, 40, 80, 0.12);
+  overflow: hidden;
+}
+
+.jl-letterhead {
+  text-align: center;
+  margin-bottom: 6mm;
+}
+
+.jl-company {
+  margin: 0;
+  font-size: 26pt;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  line-height: 1.15;
+  color: var(--jl-blue);
+  text-shadow:
+    0 1px 0 var(--jl-blue-light),
+    0 2px 3px rgba(59, 105, 191, 0.35);
+  border-bottom: 2.5px double var(--jl-blue);
+  display: inline-block;
+  padding: 0 6px 3px;
+}
+
+.jl-tagline {
+  margin: 3px 0 0;
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: var(--jl-blue);
+}
+
+.jl-title {
+  margin: 2mm 0 4mm;
+  text-align: center;
+  font-size: 14pt;
+  font-weight: 400;
+  color: var(--jl-blue);
+  text-decoration: underline;
+  letter-spacing: 1px;
+}
+
+.jl-date {
+  margin: 0 0 4mm;
+  text-align: right;
+  font-size: 14pt;
+}
+
+.jl-recipient {
+  margin-bottom: 4mm;
+}
+
+.jl-recipient p {
+  margin: 0 0 1mm;
+  font-size: 15pt;
+  line-height: 1.25;
+}
+
+.jl-subject {
+  margin: 0 0 5mm;
+  font-size: 13.5pt;
+  line-height: 1.35;
+}
+
+.jl-subject-text {
+  text-decoration: underline;
+}
+
+.jl-body {
+  font-size: 12pt;
+  line-height: 1.45;
+}
+
+.jl-body p {
+  margin: 0 0 2.6mm;
+}
+
+.jl-terms {
+  margin: 0 0 1.5mm;
+  padding-left: 5mm;
+}
+
+.jl-terms li {
+  margin-bottom: 2.2mm;
+}
+
+.jl-docs {
+  list-style: none;
+  margin: 0;
+  padding-left: 4mm;
+}
+
+.jl-docs li {
+  position: relative;
+  padding-left: 4mm;
+  margin-bottom: 2.2mm;
+}
+
+.jl-docs li::before {
+  content: '-';
+  position: absolute;
+  left: 0;
+}
+
+.jl-body-page2 {
+  padding-top: 2mm;
+}
+
+.jl-closing {
+  margin-top: 5mm !important;
+}
+
+.jl-signoff {
+  margin-top: 22mm;
+}
+
+.jl-for {
+  margin: 0 0 2mm;
+  font-size: 12pt;
+  color: var(--jl-blue);
+  font-weight: 600;
+}
+
+.jl-signature {
+  display: block;
+  height: 42px;
+  width: auto;
+  margin: 2mm 0 1mm;
+  object-fit: contain;
+}
+
+.jl-partner {
+  margin: 0 0 1.5mm;
+  font-size: 12pt;
+  color: var(--jl-blue);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.jl-partner-name {
+  margin: 0;
+  font-size: 12pt;
+  font-weight: 700;
+}
+
+.jl-page-no {
+  position: absolute;
+  left: 18mm;
+  bottom: 42mm;
+  margin: 0;
+  font-size: 12pt;
+}
+
+.jl-footer {
+  position: absolute;
+  left: 12mm;
+  right: 12mm;
+  bottom: 10mm;
+  text-align: center;
+  font-size: 11pt;
+  line-height: 1.35;
+}
+
+.jl-footer p {
+  margin: 0 0 1mm;
+}
+
+.jl-footer a {
+  color: var(--jl-blue);
+  text-decoration: underline;
+}
+
+@media print {
+  .jl-document {
+    gap: 0;
+  }
+
+  .jl-page {
+    box-shadow: none;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .jl-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
