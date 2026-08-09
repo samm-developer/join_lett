@@ -19,8 +19,8 @@ function LetterFooter() {
       </p>
       <p>
         EMAIL:{' '}
-        <a href="mailto:gopalconstruction539@gmail.com">
-          gopalconstruction539@gmail.com
+        <a href="mailto:gopalconstruction589@gmail.com">
+          gopalconstruction589@gmail.com
         </a>{' '}
         | GST NO. 24AAHFG2220K1ZQ
       </p>
